@@ -1,0 +1,15 @@
+{
+  "name": "sistema-inventario",
+  "version": "1.0.0",
+  "description": "Sistema de gestión de inventario y ventas",
+  "main": "src/app.js",
+  "type": "module",
+  "scripts": {
+    "test": "node test.js",
+    "start": "node src/app.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^4.19.2"
+  }
+}

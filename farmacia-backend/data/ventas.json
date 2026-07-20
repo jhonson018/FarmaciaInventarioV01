@@ -1,0 +1,28 @@
+[
+  {
+    "codigoProducto": "",
+    "cantidadVenta": 0,
+    "totalVenta": 0,
+    "FechaVenta": ""
+  },
+  {
+    "id": 2,
+    "producto": "Manzana",
+    "cantidad": 2,
+    "precioUnitario": 15,
+    "total": 30,
+    "montoPagado": 100,
+    "devuelta": 70,
+    "fecha": "2026-07-17T18:26:56.002Z"
+  },
+  {
+    "id": 3,
+    "producto": "Manzana",
+    "cantidad": 2,
+    "precioUnitario": 15,
+    "total": 30,
+    "montoPagado": 100,
+    "devuelta": 70,
+    "fecha": "2026-07-17T18:27:03.371Z"
+  }
+]

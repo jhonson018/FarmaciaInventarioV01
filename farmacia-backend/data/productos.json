@@ -1,0 +1,9 @@
+[
+  {
+    "codigo": "M123",
+    "nombre": "Manzana",
+    "precio": 15,
+    "cantidad": 4,
+    "tipo": "Fruta"
+  }
+]
